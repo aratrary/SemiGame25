@@ -3,7 +3,7 @@ using UnityEngine;
 using System.IO;
 using System.Collections;
 
-public class NewMonoBehaviourScript : MonoBehaviour
+/*public class NewMonoBehaviourScript : MonoBehaviour
 {
 }
 
@@ -110,4 +110,4 @@ public class nvm : MonoBehaviour
             return;
         }
     }
-}
+} */
